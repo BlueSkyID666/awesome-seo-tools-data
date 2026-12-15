@@ -1,0 +1,11 @@
+name: "Orkas"
+description: "Orkas's SeoGeoAgent turns a site URL into a prioritized technical SEO and GEO audit. With authorized repository access it can help apply selected fixes and retest them."
+source_url: "https://orkas.ai/agents/seo-geo-agent/?source=gh_everseo"
+category: "Technical SEO & Site Audits"
+tags:
+  - "ai-powered"
+  - "desktop"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/orkas.ai.ico"
+markdown: "## What it does\n\nSeoGeoAgent is a specialist in the Orkas desktop AI workspace for macOS and Windows. Give it a site URL and a visibility goal to get a prioritized SEO and GEO audit with evidence, page-level recommendations and a plan for retesting. With access to an authorized repository, it can help implement selected fixes and check the result.\n\n## Pricing\n\nOrkas offers a free plan and paid subscriptions. Model and tool use is subject to the selected plan or configured providers.\n\n## Links\n\n- Official agent guide: <https://orkas.ai/agents/seo-geo-agent/?source=gh_everseo>\n- Orkas repository: <https://github.com/Orkas-AI/Orkas> (MIT-licensed core).\n"
+updated_at: "2026-12-15 01:14"
